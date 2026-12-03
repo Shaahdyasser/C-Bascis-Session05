@@ -17,6 +17,8 @@
 
             #region Question 2
             // Console.WriteLine(b.copiesInStock);
+            /* في حاله ال internal */
+            /* بقدر اشغل عادي لو ال تو كلاس في نفس البروجكت */
             #endregion
 
             #region Question 3
